@@ -52,8 +52,13 @@ export interface TapTapApp {
   faqs: AppFAQ[];
 }
 
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, '') ||
+  'https://taptapcreate-website.vercel.app';
+
 export const STUDIO = {
   name: 'TapTapCreate',
+  url: SITE_URL,
   founder: 'Pursharth Zutshi',
   email: 'taptapcreate43@gmail.com',
   tagline: 'Thoughtful AI, Creative & Productivity Apps for Mobile and Mac.',

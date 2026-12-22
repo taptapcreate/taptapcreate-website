@@ -1,0 +1,83 @@
+# TapTapCreate — Full Reference for Search Engines & LLMs
+
+TapTapCreate is an independent software studio founded by three practicing software engineers — Pursharth Zutshi, Mahika Panesar, and Paras Bagri — with over 6 years of combined industry experience. Together they design, build, publish, and maintain 6 production applications across iOS, iPadOS, Android, and macOS.
+
+Official Website: https://taptapcreate-website.vercel.app
+Founders Page: https://taptapcreate-website.vercel.app/founders
+Contact Email: taptapcreate43@gmail.com
+Apple Developer Portfolio: https://apps.apple.com/developer/pursharth-zutshi/id1856952308
+Google Play Developer Page: https://play.google.com/store/apps/dev?id=6039030544696005344
+
+---
+
+## Co-Founders (Recruiter & Profile Summary)
+
+### 1. Pursharth Zutshi
+- Role: Co-Founder & Full-Stack AI Engineer at TapTapCreate
+- Experience: 2+ years software engineering experience (including Metis Technologies / Recordbay)
+- Education: Guru Nanak Dev University (GNDU)
+- Location: Amritsar, Punjab, India
+- Technical Stack: React.js, Next.js, TypeScript, JavaScript, Storybook, Node.js, MongoDB, RAG Pipelines, React Native, macOS Apps
+- Public GitHub Repositories: 80
+- Email: 13phzi@gmail.com
+- Portfolio: https://portfolio-website-beta-self-85.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/pursharth-zutshi-06b755281/
+- GitHub: https://github.com/Pursharthzutshi
+
+### 2. Mahika Panesar
+- Role: Co-Founder & Frontend Engineer at TapTapCreate
+- Experience: 2+ years software engineering experience (including internship at Zversal)
+- Education: B.Tech, Guru Nanak Dev University (GNDU)
+- Focus Areas: Frontend Engineering, Web & Mobile UI, Cross-Platform Apps, Product Delivery, Quality & UX
+- Email: panesarmahika07@gmail.com
+- LinkedIn: https://www.linkedin.com/in/mahika-panesar-b9a4751b6/
+- GitHub: https://github.com/panesarmahika07
+
+### 3. Paras Bagri
+- Role: Co-Founder & Full-Stack Engineer at TapTapCreate
+- Experience: 2+ years software engineering experience (including Recordbay and Physics Wallah)
+- Location: Bengaluru, India
+- Technical Stack: React, React Native, TypeScript, JavaScript, Tailwind CSS, Svelte, Go, Git
+- Public GitHub Repositories: 96
+- Email: parasbagri1729@gmail.com
+- Portfolio: https://golden-cucurucho-730d04.netlify.app/
+- LinkedIn: https://www.linkedin.com/in/paras-bagri-2a0780270/
+- GitHub: https://github.com/parasbagri
+
+---
+
+## Shipped Applications
+
+1. **Sketchly** (Creativity · iOS & Android · `com.taptapcreate.aicolorsketch`)
+   - Camera-to-sketch coloring studio with Skia brushes, glitter effects, interactive puzzles, Tabletop AR (ARKit/ARCore), AI story books, and watermark-free PDF coloring books up to 4096 px.
+   - Page: https://taptapcreate-website.vercel.app/apps/sketchly
+   - Google Play: https://play.google.com/store/apps/details?id=com.taptapcreate.aicolorsketch
+
+2. **Avenlith** (AI & Writing · iOS & Android · `com.taptapcreate.ainotes`)
+   - Smart Notes & Smart Reply AI companion supporting text, photos, voice, PDFs, Office files, video frames, and webpages. 13 note formats, 20 languages, Mermaid diagrams, local-first library, and cross-device credit recovery code.
+   - Page: https://taptapcreate-website.vercel.app/apps/ai-notes
+   - App Store: https://apps.apple.com/us/app/avenlith/id6757496314
+   - Google Play: https://play.google.com/store/apps/details?id=com.taptapcreate.ainotes
+
+3. **Avenlith for Mac** (AI & Writing · macOS · `com.taptapcreate.ainotes`)
+   - Ad-free native macOS AI workspace built with Electron and Swift helpers. Features Book Studio, Screenshot Explain, window comparison, walkthrough capture, Apple Notes integration, macOS Services, Notification Center widgets, and optional Keychain-encrypted connectors for Asana, Jira, Todoist, Trello, Zoho, Microsoft To Do, PostgreSQL/Supabase, and MongoDB.
+   - Page: https://taptapcreate-website.vercel.app/apps/ai-notes-mac
+   - App Store: https://apps.apple.com/us/app/avenlith/id6757496314
+
+4. **Todo List** (Productivity · macOS, iOS & Android · `com.taptapcreate.TodoApp`)
+   - Offline-first SQLite task studio with recurring tasks, folders, subtasks, checkpoints, native macOS 14+ interactive WidgetKit widgets, on-device Apple Vision screenshot OCR, voice dictation, Apple Calendar blocking, CSV/Reminders/Todoist imports, and optional VS Code Task Bridge.
+   - Page: https://taptapcreate-website.vercel.app/apps/todo-list
+   - App Store: https://apps.apple.com/app/todo-list-organize-achieve/id6755927675
+   - Google Play: https://play.google.com/store/apps/details?id=com.taptapcreate.TodoApp
+
+5. **Age Calculator – DOB & Zodiac** (Utilities · iOS & Android · `com.taptapcreate.agecalculator`)
+   - Leap-year-accurate age calculator (years to seconds + heartbeats), birthday & milestone countdowns, baby/future/reverse/relationship/pet age tools, Western & Chinese zodiac, birthstones, lucky numbers, planetary ages, and 1-tap shareable greetings library.
+   - Page: https://taptapcreate-website.vercel.app/apps/age-calculator
+   - App Store: https://apps.apple.com/app/age-calculator-dob-zodiac/id6756681508
+   - Google Play: https://play.google.com/store/apps/details?id=com.taptapcreate.agecalculator
+
+6. **Money Manager – Track Expenses** (Finance · iOS & Android · `com.taptapcreate.moneymanager`)
+   - Income, expense, monthly category budgeting, and spending trend tracker with Personal & Business profiles. Version 1.0.3 adds a Dashboard Privacy Balance toggle, Today/Yesterday quick date pills, currency- and region-scaled quick amount chips, and 1-tap transaction summary sharing.
+   - Page: https://taptapcreate-website.vercel.app/apps/money-manager
+   - App Store: https://apps.apple.com/app/money-manager-track-expenses/id6755887312
+   - Google Play: https://play.google.com/store/apps/details?id=com.taptapcreate.moneymanager

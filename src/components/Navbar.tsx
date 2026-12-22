@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu, Moon, Sparkles, Sun, X, ChevronDown } from 'lucide-react';
+import { Menu, Moon, Sun, X, ChevronDown } from 'lucide-react';
 import { APPS, STUDIO } from '@/data/apps';
 import { useTheme } from './ThemeProvider';
 
@@ -33,9 +33,11 @@ export default function Navbar() {
           className="group flex items-center gap-2.5 text-slate-900 dark:text-white"
           onClick={() => setMobileOpen(false)}
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-violet-600 via-indigo-600 to-sky-500 text-white shadow-sm shadow-violet-500/25 transition-transform duration-200 group-hover:scale-105">
-            <Sparkles className="h-4.5 w-4.5" />
-          </span>
+          <img
+            src="/images/taptapcreate-mark.jpg"
+            alt={`${STUDIO.name} logo`}
+            className="h-9 w-9 rounded-xl border border-slate-200/80 object-cover shadow-sm transition-transform duration-200 group-hover:scale-105 dark:border-slate-700/80"
+          />
           <div className="flex flex-col leading-none">
             <span className="text-base font-bold tracking-tight">{STUDIO.name}</span>
             <span className="text-[11px] font-medium text-slate-500 dark:text-slate-400">

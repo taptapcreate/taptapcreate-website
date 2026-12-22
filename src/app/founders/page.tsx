@@ -3,7 +3,6 @@ import Link from 'next/link';
 import {
   ArrowRight,
   ArrowUpRight,
-  Briefcase,
   Building2,
   CheckCircle2,
   Code2,
@@ -16,13 +15,45 @@ import {
   ShieldCheck,
   Users,
 } from 'lucide-react';
-import { APPS, STUDIO } from '@/data/apps';
+import { APPS, SITE_URL, STUDIO } from '@/data/apps';
 import { FOUNDERS } from '@/data/founders';
 import EmailActionButton from '@/components/EmailActionButton';
+import JsonLd from '@/components/JsonLd';
 
 export const metadata: Metadata = {
-  title: 'Founders & Engineering Team',
-  description: `Meet the 3 co-founders and software engineers behind ${STUDIO.name}: Pursharth Zutshi, Mahika Panesar, and Paras Bagri—each with 2+ years of industry experience.`,
+  title: 'Founders — Pursharth Zutshi, Mahika Panesar & Paras Bagri',
+  description: `Meet the 3 co-founders and software engineers behind ${STUDIO.name}: Pursharth Zutshi (Full-Stack AI Engineer), Mahika Panesar (Frontend Engineer), and Paras Bagri (Full-Stack Engineer) — 6 live shipped apps across iOS, Android, and macOS.`,
+  keywords: [
+    'Pursharth Zutshi',
+    'Mahika Panesar',
+    'Paras Bagri',
+    'TapTapCreate Founders',
+    'Software Engineer',
+    'Full Stack Developer',
+    'Frontend Engineer',
+    'React Next.js Developer',
+    'React Native Developer',
+    'GNDU',
+    'Physics Wallah',
+    'Recordbay',
+    'Zversal',
+  ],
+  alternates: {
+    canonical: '/founders',
+  },
+  openGraph: {
+    type: 'profile',
+    url: `${SITE_URL}/founders`,
+    title: 'TapTapCreate Founders — Pursharth Zutshi, Mahika Panesar & Paras Bagri',
+    description:
+      'Three practicing software engineers building and shipping 6 live apps across iOS, Android, and macOS.',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'TapTapCreate Founders — 3 Engineers, 6 Shipped Apps',
+    description:
+      'Meet Pursharth Zutshi, Mahika Panesar & Paras Bagri — LinkedIn, GitHub, portfolios, and verified shipped work.',
+  },
 };
 
 function LinkedInIcon({ className = 'h-4 w-4' }: { className?: string }) {
@@ -42,8 +73,70 @@ function GitHubIcon({ className = 'h-4 w-4' }: { className?: string }) {
 }
 
 export default function FoundersPage() {
+  const foundersSchema = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'ProfilePage',
+      name: `Founders & Engineering Team — ${STUDIO.name}`,
+      url: `${SITE_URL}/founders`,
+      description:
+        'Three practicing software engineers who co-founded TapTapCreate and shipped 6 production apps.',
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: FOUNDERS.map((founder, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          item: {
+            '@type': 'Person',
+            name: founder.name,
+            jobTitle: founder.role,
+            description: founder.summary,
+            email: `mailto:${founder.email}`,
+            url: founder.portfolioUrl || founder.linkedinUrl,
+            worksFor: {
+              '@type': 'Organization',
+              name: STUDIO.name,
+              url: SITE_URL,
+            },
+            ...(founder.location
+              ? {
+                  homeLocation: {
+                    '@type': 'Place',
+                    name: founder.location,
+                  },
+                }
+              : {}),
+            ...(founder.education
+              ? {
+                  alumniOf: {
+                    '@type': 'CollegeOrUniversity',
+                    name: 'Guru Nanak Dev University',
+                  },
+                }
+              : {}),
+            knowsAbout: founder.skills,
+            sameAs: [
+              founder.linkedinUrl,
+              founder.githubUrl,
+              ...(founder.portfolioUrl ? [founder.portfolioUrl] : []),
+            ],
+          },
+        })),
+      },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+        { '@type': 'ListItem', position: 2, name: 'Founders', item: `${SITE_URL}/founders` },
+      ],
+    },
+  ];
+
   return (
     <div className="pb-20">
+      <JsonLd data={foundersSchema} />
       {/* HERO */}
       <section className="studio-grid-bg relative overflow-hidden border-b border-slate-200/80 dark:border-slate-800/80">
         <div className="pointer-events-none absolute inset-x-0 -top-40 -z-10 flex justify-center overflow-hidden blur-3xl">
@@ -66,19 +159,14 @@ export default function FoundersPage() {
             </h1>
 
             <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-slate-600 dark:text-slate-300 sm:text-lg">
-              {STUDIO.name} is founded and engineered by three practicing software engineers—each with{' '}
-              <strong className="font-semibold text-slate-900 dark:text-white">
-                2+ years of industry experience
-              </strong>{' '}
-              in software companies and a proven track record of taking real products live on the Apple App Store, Google Play, and macOS.
+              {STUDIO.name} is founded and engineered by three practicing software engineers building in company teams and shipping real products live on the Apple App Store, Google Play, and macOS.
             </p>
           </div>
 
           {/* Proof-of-Work Stats Strip */}
-          <div className="mx-auto mt-12 grid max-w-4xl grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
+          <div className="mx-auto mt-12 grid max-w-3xl grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-4">
             {[
               { label: 'Co-Founders', value: '3 Engineers', icon: Users },
-              { label: 'Combined Exp.', value: '6+ Years', icon: Briefcase },
               { label: 'Live Products', value: `${APPS.length} Shipped Apps`, icon: Rocket },
               { label: 'Platforms', value: 'iOS · Android · Mac', icon: Layers },
             ].map((stat) => (
@@ -153,19 +241,9 @@ export default function FoundersPage() {
                     <h3 className="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white">
                       {founder.name}
                     </h3>
-                    <p className="mt-0.5 text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    <p className="mt-1 text-xs font-semibold text-slate-600 dark:text-slate-300">
                       {founder.role}
                     </p>
-                    <span
-                      className="mt-2 inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-bold"
-                      style={{
-                        backgroundColor: `${founder.accentFrom}18`,
-                        color: founder.accentFrom,
-                      }}
-                    >
-                      <Briefcase className="h-3 w-3" />
-                      {founder.experience}
-                    </span>
                   </div>
                 </div>
 
@@ -178,7 +256,7 @@ export default function FoundersPage() {
                         style={{ color: founder.accentFrom }}
                       />
                       <span>
-                        <strong className="font-semibold">Experience:</strong>{' '}
+                        <strong className="font-semibold">Background:</strong>{' '}
                         {founder.companies.join(' · ')}
                       </span>
                     </div>

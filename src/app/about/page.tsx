@@ -1,11 +1,17 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, ArrowUpRight, Code2, Cpu, Layers, ShieldCheck, Sparkles } from 'lucide-react';
-import { APPS, STUDIO } from '@/data/apps';
+import { APPS, SITE_URL, STUDIO } from '@/data/apps';
 
 export const metadata: Metadata = {
   title: 'About TapTapCreate',
-  description: `Learn about ${STUDIO.name}, founded by ${STUDIO.founder}, and how we craft creative, AI, and productivity apps for iOS, Android, and macOS.`,
+  description: `Learn about ${STUDIO.name}, co-founded by Pursharth Zutshi, Mahika Panesar, and Paras Bagri, and how we craft creative, AI, and productivity apps for iOS, Android, and macOS.`,
+  alternates: { canonical: '/about' },
+  openGraph: {
+    url: `${SITE_URL}/about`,
+    title: `About ${STUDIO.name}`,
+    description: `Meet the studio behind Sketchly, Avenlith, Todo List, Age Calculator, and Money Manager.`,
+  },
 };
 
 export default function AboutPage() {

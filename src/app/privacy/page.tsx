@@ -5,6 +5,7 @@ import { STUDIO } from '@/data/apps';
 export const metadata: Metadata = {
   title: 'Privacy Policy',
   description: `Privacy Policy for ${STUDIO.name} apps: Sketchly, Avenlith (iOS, Android & macOS), Todo List, Age Calculator, and Money Manager.`,
+  alternates: { canonical: '/privacy' },
 };
 
 export default function PrivacyPage() {
