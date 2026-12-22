@@ -4,7 +4,6 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
   ArrowLeft,
-  ArrowUpRight,
   CheckCircle2,
   Cpu,
   HelpCircle,
@@ -15,6 +14,7 @@ import {
 } from 'lucide-react';
 import { APPS, getAppBySlug, STUDIO } from '@/data/apps';
 import AppPreviewShowcase from '@/components/AppPreviewShowcase';
+import StoreButtons from '@/components/StoreButtons';
 
 export function generateStaticParams() {
   return APPS.map((app) => ({ slug: app.slug }));
@@ -98,25 +98,16 @@ export default async function AppDetailPage({
               </p>
 
               {/* Store CTAs */}
-              <div className="mt-7 flex flex-wrap gap-3">
-                {app.storeLinks.map((store) => (
-                  <a
-                    key={store.label}
-                    href={store.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-2xl px-5 py-3 text-sm font-semibold text-white shadow-md transition-transform hover:-translate-y-0.5"
-                    style={{
-                      background: `linear-gradient(135deg, ${app.accentColor}, ${app.accentSecondary})`,
-                    }}
-                  >
-                    <span>{store.label}</span>
-                    <ArrowUpRight className="h-4 w-4" />
-                  </a>
-                ))}
+              <div className="mt-7 flex flex-wrap items-center gap-3">
+                <StoreButtons
+                  links={app.storeLinks}
+                  variant="detail"
+                  accentColor={app.accentColor}
+                  accentSecondary={app.accentSecondary}
+                />
                 <Link
                   href="/support#contact"
-                  className="inline-flex items-center gap-2 rounded-2xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800"
+                  className="inline-flex items-center gap-2 rounded-2xl border border-slate-300 bg-white px-5 py-3.5 text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800"
                 >
                   Ask Support
                 </Link>
@@ -362,7 +353,7 @@ export default async function AppDetailPage({
               View All Apps →
             </Link>
           </div>
-          <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {otherApps.map((other) => (
               <Link
                 key={other.slug}

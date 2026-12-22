@@ -4,7 +4,7 @@ import { STUDIO } from '@/data/apps';
 
 export const metadata: Metadata = {
   title: 'All Apps',
-  description: `Browse all mobile and macOS apps built by ${STUDIO.name}: Sketchly, AI Notes, AI Notes for Mac, and Todo List.`,
+  description: `Browse all mobile and macOS apps built by ${STUDIO.name}: Sketchly, Avenlith, Avenlith for Mac, Todo List, Age Calculator, and Money Manager.`,
 };
 
 export default function AppsPage() {

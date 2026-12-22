@@ -1,5 +1,5 @@
 export type Platform = 'iOS' | 'Android' | 'macOS';
-export type AppCategory = 'Creativity' | 'AI & Writing' | 'Productivity';
+export type AppCategory = 'Creativity' | 'AI & Writing' | 'Productivity' | 'Utilities' | 'Finance';
 
 export interface AppFeatureGroup {
   title: string;
@@ -61,7 +61,14 @@ export const STUDIO = {
     'TapTapCreate is an independent software studio crafting fast, privacy-conscious apps across iOS, Android, and macOS—from camera-powered family coloring studios to native AI workspaces and local-first task managers.',
   appleDeveloperUrl: 'https://apps.apple.com/developer/pursharth-zutshi/id1856952308',
   googlePlayDeveloperUrl: 'https://play.google.com/store/apps/dev?id=6039030544696005344',
-  aiNotesAppStoreUrl: 'https://apps.apple.com/app/id6757496314',
+  avenlithAppStoreUrl: 'https://apps.apple.com/us/app/avenlith/id6757496314',
+  avenlithPlayStoreUrl: 'https://play.google.com/store/apps/details?id=com.taptapcreate.ainotes',
+  todoListAppStoreUrl: 'https://apps.apple.com/app/todo-list-organize-achieve/id6755927675',
+  todoListPlayStoreUrl: 'https://play.google.com/store/apps/details?id=com.taptapcreate.TodoApp',
+  ageCalculatorAppStoreUrl: 'https://apps.apple.com/app/age-calculator-dob-zodiac/id6756681508',
+  ageCalculatorPlayStoreUrl: 'https://play.google.com/store/apps/details?id=com.taptapcreate.agecalculator',
+  moneyManagerAppStoreUrl: 'https://apps.apple.com/app/money-manager-track-expenses/id6755887312',
+  moneyManagerPlayStoreUrl: 'https://play.google.com/store/apps/details?id=com.taptapcreate.moneymanager',
   sketchlyPlayStoreUrl: 'https://play.google.com/store/apps/details?id=com.taptapcreate.aicolorsketch',
 };
 
@@ -93,12 +100,12 @@ export const APPS: TapTapApp[] = [
     ],
     storeLinks: [
       {
-        label: 'Get on Google Play',
+        label: 'Google Play',
         platform: 'Android',
         href: STUDIO.sketchlyPlayStoreUrl,
       },
       {
-        label: 'View on App Store',
+        label: 'App Store',
         platform: 'iOS',
         href: STUDIO.appleDeveloperUrl,
         note: 'Available under TapTapCreate developer portfolio',
@@ -225,13 +232,13 @@ export const APPS: TapTapApp[] = [
   },
   {
     slug: 'ai-notes',
-    name: 'AI Notes: Write & Reply',
-    shortName: 'AI Notes',
+    name: 'Avenlith',
+    shortName: 'Avenlith',
     subtitle: 'Smart Notes & Smart Reply for iOS and Android',
     tagline:
       'Turn text, photos, voice, PDFs, Office documents, videos, and webpages into organized notes—and craft polished replies fast.',
     description:
-      'AI Notes: Write & Reply brings two everyday superpowers together on iPhone, iPad, and Android. Capture anything from meetings, screenshots, voice memos, or documents into structured notes with optional Mermaid diagrams, or switch to Smart Reply to draft, refine, and tone-match any message.',
+      'Avenlith brings two everyday superpowers together on iPhone, iPad, and Android. Capture anything from meetings, screenshots, voice memos, or documents into structured notes with optional Mermaid diagrams, or switch to Smart Reply to draft, refine, and tone-match any message.',
     category: 'AI & Writing',
     platforms: ['iOS', 'Android'],
     bundleId: 'com.taptapcreate.ainotes',
@@ -248,14 +255,14 @@ export const APPS: TapTapApp[] = [
     ],
     storeLinks: [
       {
-        label: 'Download on App Store',
+        label: 'App Store',
         platform: 'iOS',
-        href: STUDIO.aiNotesAppStoreUrl,
+        href: STUDIO.avenlithAppStoreUrl,
       },
       {
-        label: 'TapTapCreate on Google Play',
+        label: 'Google Play',
         platform: 'Android',
-        href: STUDIO.googlePlayDeveloperUrl,
+        href: STUDIO.avenlithPlayStoreUrl,
       },
     ],
     featureGroups: [
@@ -365,19 +372,19 @@ export const APPS: TapTapApp[] = [
   },
   {
     slug: 'ai-notes-mac',
-    name: 'AI Notes for Mac',
-    shortName: 'AI Notes Mac',
+    name: 'Avenlith for Mac',
+    shortName: 'Avenlith Mac',
     subtitle: 'Focused AI Workspace, Book Studio & macOS Integrations',
     tagline:
-      'Everything from AI Notes—reimagined for macOS with Book Studio, screen & window capture, Apple Notes sync, and optional workplace connectors.',
+      'Everything from Avenlith—reimagined for macOS with Book Studio, screen & window capture, Apple Notes sync, and optional workplace connectors.',
     description:
-      'Built specifically for macOS with Electron and native Swift helpers, AI Notes for Mac turns your desktop into a calm, ad-free command center for writing, research, and long-form book creation. Capture screen regions, compare two windows, invoke macOS Services in any app, or preview tasks from Asana, Jira, Todoist, and databases before sending a single line to AI.',
+      'Built specifically for macOS with Electron and native Swift helpers, Avenlith for Mac turns your desktop into a calm, ad-free command center for writing, research, and long-form book creation. Capture screen regions, compare two windows, invoke macOS Services in any app, or preview tasks from Asana, Jira, Todoist, and databases before sending a single line to AI.',
     category: 'AI & Writing',
     platforms: ['macOS'],
     bundleId: 'com.taptapcreate.ainotes',
     icon: '/images/apps/ai-notes-mac-icon.png',
     previewImage: '/images/previews/ai-notes-mac-preview.png',
-    previewCaption: 'AI Notes for Mac Home dashboard: Smart Notes, Smart Reply, Screenshot tools, AI Impact, and local folders.',
+    previewCaption: 'Avenlith for Mac Home dashboard: Smart Notes, Smart Reply, Screenshot tools, AI Impact, and local folders.',
     accentColor: '#8B5CF6',
     accentSecondary: '#06B6D4',
     gradientClass: 'from-slate-900 via-violet-900 to-cyan-700',
@@ -390,9 +397,9 @@ export const APPS: TapTapApp[] = [
     ],
     storeLinks: [
       {
-        label: 'Download on Mac App Store',
+        label: 'Mac App Store',
         platform: 'macOS',
-        href: STUDIO.aiNotesAppStoreUrl,
+        href: STUDIO.avenlithAppStoreUrl,
       },
     ],
     featureGroups: [
@@ -476,7 +483,7 @@ export const APPS: TapTapApp[] = [
     ],
     faqs: [
       {
-        question: 'Does my iPhone/iPad AI Notes Pro subscription work on Mac?',
+        question: 'Does my iPhone/iPad Avenlith Pro subscription work on Mac?',
         answer:
           'Yes. Use Restore purchases with the same Apple Account on your Mac to share your active Apple Pro daily allowance, and link your recovery code for purchased credits.',
       },
@@ -517,14 +524,19 @@ export const APPS: TapTapApp[] = [
     ],
     storeLinks: [
       {
-        label: 'TapTapCreate on App Store',
+        label: 'App Store',
         platform: 'iOS',
-        href: STUDIO.appleDeveloperUrl,
+        href: STUDIO.todoListAppStoreUrl,
       },
       {
-        label: 'TapTapCreate on Google Play',
+        label: 'Google Play',
         platform: 'Android',
-        href: STUDIO.googlePlayDeveloperUrl,
+        href: STUDIO.todoListPlayStoreUrl,
+      },
+      {
+        label: 'Mac App Store',
+        platform: 'macOS',
+        href: STUDIO.todoListAppStoreUrl,
       },
     ],
     featureGroups: [
@@ -623,6 +635,242 @@ export const APPS: TapTapApp[] = [
       },
     ],
   },
+  {
+    slug: 'age-calculator',
+    name: 'Age Calculator – DOB & Zodiac',
+    shortName: 'Age Calculator',
+    subtitle: 'Exact Age, Milestones, Zodiac & Greetings Companion',
+    tagline:
+      'Calculate your exact age down to the second, track baby, pet, and relationship milestones, explore zodiac & planetary ages, and share curated greetings.',
+    description:
+      'Age Calculator – DOB & Zodiac is more than a simple date tool. Enter any birth date to see exact age in years, months, weeks, days, hours, minutes, and seconds—plus birthday countdowns, baby & pet age calculators, relationship trackers, Western & Chinese zodiac insights, planetary ages, and hundreds of 1-tap shareable greetings.',
+    category: 'Utilities',
+    platforms: ['iOS', 'Android'],
+    bundleId: 'com.taptapcreate.agecalculator',
+    icon: '/images/apps/age-calculator-icon.jpg',
+    accentColor: '#2563EB',
+    accentSecondary: '#6366F1',
+    gradientClass: 'from-blue-600 via-indigo-600 to-sky-500',
+    badgeText: 'Life Timeline & Tools',
+    heroStats: [
+      { label: 'Platforms', value: 'iOS & Android' },
+      { label: 'Precision', value: 'Years to Seconds' },
+      { label: 'Astro Tools', value: 'Zodiac & Planets' },
+      { label: 'Theme', value: 'Light & Dark Mode' },
+    ],
+    storeLinks: [
+      {
+        label: 'App Store',
+        platform: 'iOS',
+        href: STUDIO.ageCalculatorAppStoreUrl,
+      },
+      {
+        label: 'Google Play',
+        platform: 'Android',
+        href: STUDIO.ageCalculatorPlayStoreUrl,
+      },
+    ],
+    featureGroups: [
+      {
+        title: 'Precision Age & Life Statistics',
+        description:
+          'Accurate leap-year-aware calculations with rich time breakdowns and upcoming milestones.',
+        highlights: [
+          'Exact age in years, months, weeks, days, hours, minutes, and live seconds',
+          'Next birthday countdown with full date details and milestone trackers (18, 21, 30, 50 & more)',
+          'Life statistics including total days, weeks, hours, minutes, and estimated heartbeats',
+        ],
+      },
+      {
+        title: 'Specialized Age & Lifestyle Calculators',
+        description:
+          'Dedicated calculators for parents, couples, and pet owners—all in one lightweight app.',
+        highlights: [
+          'Baby Age Tracker measuring infant and toddler age precisely in weeks and days',
+          'Future Age Predictor (age on any future date) & Reverse Calculator (age to birth year)',
+          'Relationship / Love Tracker down to the exact day plus Dog & Cat pet-to-human age converters',
+        ],
+      },
+      {
+        title: 'Zodiac, Astro & Planetary Ages',
+        description:
+          'Explore fun personality, birthstone, and cosmic insights based on your date of birth.',
+        highlights: [
+          'Western & Chinese Zodiac signs with spirit animal, personality traits, and compatibility',
+          'Birthstone details along with lucky numbers and lucky days',
+          'Planetary Age calculator across Mercury, Venus, Earth, Mars, Jupiter, and Saturn',
+        ],
+      },
+      {
+        title: 'Curated Greetings & Occasions Library',
+        description:
+          'Find and share thoughtful messages for every celebration in a single tap.',
+        highlights: [
+          'Hundreds of ready-to-send greetings for Birthdays, Anniversaries, Holidays, and New Year',
+          'Categories for Family (Mom, Dad, Brother, Sister), Motivation, Thank You, and Sorry',
+          'Clean modern interface with dark mode support and instant 1-tap sharing',
+        ],
+      },
+    ],
+    integrations: [
+      '1-Tap Native OS Share Sheet',
+      'Leap-Year Standard Date Engine',
+      'Western & Chinese Zodiac Lookup',
+      'Dark Mode & Lightweight Offline UI',
+    ],
+    plans: [
+      {
+        name: 'Free with Optional Upgrades',
+        summary: 'All core age calculators, zodiac insights, milestone trackers, and greetings included.',
+        bullets: [
+          'Exact DOB calculation, life stats & birthday milestone countdowns',
+          'Baby, future, reverse, relationship & dog/cat pet age calculators',
+          'Western/Chinese zodiac, planetary ages & full greetings library',
+          'Supported by ads with optional in-app purchases',
+        ],
+      },
+    ],
+    privacyHighlights: [
+      'All date, zodiac, pet, and milestone calculations run locally and instantly on your device.',
+      'Lightweight utility built without requiring accounts or cloud profiles.',
+      'Dedicated app Privacy Policy & Terms available at age-calculator-website-beta.vercel.app.',
+    ],
+    faqs: [
+      {
+        question: 'Does Age Calculator account for leap years accurately?',
+        answer:
+          'Yes. All calculations follow standard leap-year calendar rules to show accurate years, months, weeks, days, and countdowns.',
+      },
+      {
+        question: 'Can I calculate pet ages or baby ages in weeks?',
+        answer:
+          'Yes. Dedicated tools include a Baby Age Tracker (in weeks and days), Dog and Cat human-age converters, a Future Age Predictor, a Reverse Birth Year calculator, and a Relationship Tracker.',
+      },
+      {
+        question: 'Does it include shareable birthday and anniversary messages?',
+        answer:
+          'Yes. Browse hundreds of curated greetings across Birthdays, Anniversaries, Holidays, Family, Motivation, Thank You, and Sorry—ready to share with one tap.',
+      },
+    ],
+  },
+  {
+    slug: 'money-manager',
+    name: 'Money Manager – Track Expenses',
+    shortName: 'Money Manager',
+    subtitle: 'Track Income, Expenses, Budgets & Spending Trends',
+    tagline:
+      'A clean, intuitive finance manager for tracking daily income, expenses, monthly category budgets, and spending trends across personal and business profiles.',
+    description:
+      'Money Manager – Track Expenses gives you a clear picture of where your money goes in one calm dashboard. Log income and expenses fast with quick date pills and region-scaled amount chips, hide balances instantly with the Privacy Balance toggle, organize monthly budgets by category with auto-calculated totals, and analyze spending trends.',
+    category: 'Finance',
+    platforms: ['iOS', 'Android'],
+    bundleId: 'com.taptapcreate.moneymanager',
+    icon: '/images/apps/money-manager-icon.jpg',
+    accentColor: '#059669',
+    accentSecondary: '#10B981',
+    gradientClass: 'from-emerald-600 via-green-600 to-teal-500',
+    badgeText: 'Personal & Business Finance',
+    heroStats: [
+      { label: 'Platforms', value: 'iOS, iPadOS & Android' },
+      { label: 'Profiles', value: 'Personal & Business' },
+      { label: 'Privacy', value: 'Balance Hide Toggle' },
+      { label: 'Latest', value: 'v1.0.3 Quick Entry' },
+    ],
+    storeLinks: [
+      {
+        label: 'App Store',
+        platform: 'iOS',
+        href: STUDIO.moneyManagerAppStoreUrl,
+      },
+      {
+        label: 'Google Play',
+        platform: 'Android',
+        href: STUDIO.moneyManagerPlayStoreUrl,
+      },
+    ],
+    featureGroups: [
+      {
+        title: 'Clear Income & Expense Timeline',
+        description:
+          'See every transaction clearly organized with income, spending, and balance at a glance.',
+        highlights: [
+          'Unified timeline displaying income and expenses together for quick daily review',
+          'Separate Personal and Business finance tracking in one simple dashboard',
+          '1-tap sharing from transaction details to send clean summary notes',
+        ],
+      },
+      {
+        title: 'Fast Entry & Privacy Balance Toggle',
+        description:
+          'Updated in v1.0.3 to make recording transactions effortless and discreet in public.',
+        highlights: [
+          'Privacy Balance toggle on the Dashboard to quickly hide or show your amounts anytime',
+          'Today and Yesterday quick date pills when adding a new transaction',
+          'Currency- and region-scaled quick amount chips (e.g., +$5, +$10, +$50, +$100)',
+        ],
+      },
+      {
+        title: 'Monthly & Category Budgeting',
+        description:
+          'Plan your month ahead and stay in control of how much remains.',
+        highlights: [
+          'Set monthly budgets and immediately see remaining funds as you log expenses',
+          'Add category-level budget amounts with instant auto-calculated monthly totals',
+          'Stay organized across recurring everyday categories like food, travel, bills, and healthcare',
+        ],
+      },
+      {
+        title: 'Spending Trends & Visual Insights',
+        description:
+          'Understand your financial habits with clear breakdowns over time.',
+        highlights: [
+          'Visual category charts including multi-month spending breakdowns (e.g., last 4 months)',
+          'At-a-glance monthly income, spending, and balance summary cards',
+          'Optimized performance and compatibility across iPhone, iPad, and Android',
+        ],
+      },
+    ],
+    integrations: [
+      'Currency- & Region-Scaled Quick Chips',
+      '1-Tap Transaction Summary Sharing',
+      'iOS, iPadOS & Android Support',
+      'Encrypted Data in Transit',
+    ],
+    plans: [
+      {
+        name: 'Free with Optional Upgrades',
+        summary: 'Core income, expense, budgeting, and spending analytics available free to start.',
+        bullets: [
+          'Income & expense timeline with Personal & Business tracking',
+          'Monthly category budgets with auto-calculated totals',
+          'Privacy Balance toggle, quick date pills & scaled amount chips',
+          'Supported by ads with optional in-app purchases',
+        ],
+      },
+    ],
+    privacyHighlights: [
+      'Privacy Balance toggle hides sensitive dashboard numbers in one tap when around others.',
+      'Data is encrypted in transit per Google Play Data safety disclosures.',
+      'Dedicated app Privacy Policy & Terms available at money-manager-app-website.vercel.app.',
+    ],
+    faqs: [
+      {
+        question: 'Can I hide my balances on the dashboard?',
+        answer:
+          'Yes. Version 1.0.3 added a Privacy Balance toggle directly on the Dashboard so you can quickly hide or show your amounts anytime.',
+      },
+      {
+        question: 'Can I track both personal and business spending?',
+        answer:
+          'Yes. Money Manager lets you organize monthly budgets and separate personal and business finances inside one clean dashboard.',
+      },
+      {
+        question: 'How does quick transaction entry work?',
+        answer:
+          'When adding a transaction, use Today / Yesterday quick date pills and currency-scaled amount chips (such as +$5, +$10, +$50, +$100) for faster entry, then share a clean summary note in 1 tap.',
+      },
+    ],
+  },
 ];
 
 export function getAppBySlug(slug: string): TapTapApp | undefined {
@@ -634,19 +882,19 @@ export const STUDIO_FAQS = [
     category: 'General',
     question: 'What is TapTapCreate?',
     answer:
-      'TapTapCreate is an independent app studio founded by Pursharth Zutshi, focused on building fast, privacy-respecting mobile and macOS desktop apps across creativity (Sketchly), AI writing & research (AI Notes Mobile & Mac), and task productivity (Todo List).',
+      'TapTapCreate is an independent app studio co-founded by three software engineers—Pursharth Zutshi, Mahika Panesar, and Paras Bagri—focused on building fast, privacy-respecting mobile and macOS desktop apps across creativity (Sketchly), AI writing & research (Avenlith Mobile & Mac), task productivity (Todo List), utilities (Age Calculator), and personal finance (Money Manager).',
   },
   {
     category: 'Cross-Device & Credits',
-    question: 'How do AI Notes credits and subscriptions work across devices?',
+    question: 'How do Avenlith credits and subscriptions work across devices?',
     answer:
-      'In AI Notes, an active Apple Pro subscription shares its daily allowance automatically across your iPhone, iPad, and Mac using the same Apple Account (via Restore Purchases). Purchased credit packs can also be linked across iOS, Android, and macOS using your private recovery code.',
+      'In Avenlith, an active Apple Pro subscription shares its daily allowance automatically across your iPhone, iPad, and Mac using the same Apple Account (via Restore Purchases). Purchased credit packs can also be linked across iOS, Android, and macOS using your private recovery code.',
   },
   {
     category: 'Privacy',
     question: 'Does TapTapCreate sync my private notes, sketches, or tasks to a cloud library?',
     answer:
-      'Sketchly drawings, AI Notes libraries, and Todo List task stores are designed local-first—your saved files live on your device unless you explicitly export, back up, or connect an optional sync/workplace integration.',
+      'Sketchly drawings, Avenlith libraries, and Todo List task stores are designed local-first—your saved files live on your device unless you explicitly export, back up, or connect an optional sync/workplace integration.',
   },
   {
     category: 'Support',

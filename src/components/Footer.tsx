@@ -70,6 +70,14 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm">
               <li>
                 <Link
+                  href="/founders"
+                  className="text-slate-600 transition-colors hover:text-violet-600 dark:text-slate-400 dark:hover:text-violet-400"
+                >
+                  Founders
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/about"
                   className="text-slate-600 transition-colors hover:text-violet-600 dark:text-slate-400 dark:hover:text-violet-400"
                 >
@@ -141,12 +149,45 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href={STUDIO.aiNotesAppStoreUrl}
+                  href={STUDIO.avenlithAppStoreUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-slate-600 transition-colors hover:text-violet-600 dark:text-slate-400 dark:hover:text-violet-400"
                 >
-                  AI Notes on App Store
+                  Avenlith on App Store
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+              </li>
+              <li>
+                <a
+                  href={STUDIO.avenlithPlayStoreUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-slate-600 transition-colors hover:text-violet-600 dark:text-slate-400 dark:hover:text-violet-400"
+                >
+                  Avenlith on Google Play
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+              </li>
+              <li>
+                <a
+                  href={STUDIO.todoListAppStoreUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-slate-600 transition-colors hover:text-violet-600 dark:text-slate-400 dark:hover:text-violet-400"
+                >
+                  Todo List on App Store
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+              </li>
+              <li>
+                <a
+                  href={STUDIO.todoListPlayStoreUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-slate-600 transition-colors hover:text-violet-600 dark:text-slate-400 dark:hover:text-violet-400"
+                >
+                  Todo List on Google Play
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
               </li>
@@ -158,6 +199,50 @@ export default function Footer() {
                   className="inline-flex items-center gap-1.5 text-slate-600 transition-colors hover:text-violet-600 dark:text-slate-400 dark:hover:text-violet-400"
                 >
                   Sketchly on Google Play
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+              </li>
+              <li>
+                <a
+                  href={STUDIO.ageCalculatorPlayStoreUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-slate-600 transition-colors hover:text-violet-600 dark:text-slate-400 dark:hover:text-violet-400"
+                >
+                  Age Calculator on Google Play
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+              </li>
+              <li>
+                <a
+                  href={STUDIO.ageCalculatorAppStoreUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-slate-600 transition-colors hover:text-violet-600 dark:text-slate-400 dark:hover:text-violet-400"
+                >
+                  Age Calculator on App Store
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+              </li>
+              <li>
+                <a
+                  href={STUDIO.moneyManagerPlayStoreUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-slate-600 transition-colors hover:text-violet-600 dark:text-slate-400 dark:hover:text-violet-400"
+                >
+                  Money Manager on Google Play
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+              </li>
+              <li>
+                <a
+                  href={STUDIO.moneyManagerAppStoreUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-slate-600 transition-colors hover:text-violet-600 dark:text-slate-400 dark:hover:text-violet-400"
+                >
+                  Money Manager on App Store
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
               </li>
@@ -178,6 +263,9 @@ export default function Footer() {
             </Link>
             <Link href="/support" className="hover:text-slate-900 dark:hover:text-white">
               Support
+            </Link>
+            <Link href="/founders" className="hover:text-slate-900 dark:hover:text-white">
+              Founders
             </Link>
             <Link href="/about" className="hover:text-slate-900 dark:hover:text-white">
               About

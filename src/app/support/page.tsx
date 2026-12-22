@@ -4,7 +4,7 @@ import { STUDIO } from '@/data/apps';
 
 export const metadata: Metadata = {
   title: 'Support & FAQ',
-  description: `Get help with ${STUDIO.name} apps: Sketchly, AI Notes, AI Notes for Mac, and Todo List.`,
+  description: `Get help with ${STUDIO.name} apps: Sketchly, Avenlith, Avenlith for Mac, Todo List, Age Calculator, and Money Manager.`,
 };
 
 export default function SupportPage() {
@@ -18,7 +18,7 @@ export default function SupportPage() {
           Support &amp; Frequently Asked Questions
         </h1>
         <p className="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-300">
-          Browse answers across all four {STUDIO.name} apps, or prepare a direct support email to{' '}
+          Browse answers across all six {STUDIO.name} apps, or prepare a direct support email to{' '}
           <a
             href={`mailto:${STUDIO.email}`}
             className="font-semibold text-violet-600 underline dark:text-violet-400"
