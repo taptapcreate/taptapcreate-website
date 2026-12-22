@@ -1,6 +1,6 @@
 # TapTapCreate — Full Reference for Search Engines & LLMs
 
-TapTapCreate is an independent software studio founded by three practicing software engineers — Pursharth Zutshi, Mahika Panesar, and Paras Bagri — with over 6 years of combined industry experience. Together they design, build, publish, and maintain 6 production applications across iOS, iPadOS, Android, and macOS.
+TapTapCreate is an independent software studio founded by three practicing software engineers — Pursharth Zutshi, Mahika Panesar, and Paras Bagri. Together they design, build, publish, and maintain 6 production applications across iOS, iPadOS, Android, and macOS.
 
 Official Website: https://taptapcreate-website.vercel.app
 Founders Page: https://taptapcreate-website.vercel.app/founders
@@ -14,7 +14,7 @@ Google Play Developer Page: https://play.google.com/store/apps/dev?id=6039030544
 
 ### 1. Pursharth Zutshi
 - Role: Co-Founder & Full-Stack AI Engineer at TapTapCreate
-- Experience: 2+ years software engineering experience (including Metis Technologies / Recordbay)
+- Background: Metis Technologies / Recordbay
 - Education: Guru Nanak Dev University (GNDU)
 - Location: Amritsar, Punjab, India
 - Technical Stack: React.js, Next.js, TypeScript, JavaScript, Storybook, Node.js, MongoDB, RAG Pipelines, React Native, macOS Apps
@@ -26,7 +26,7 @@ Google Play Developer Page: https://play.google.com/store/apps/dev?id=6039030544
 
 ### 2. Mahika Panesar
 - Role: Co-Founder & Frontend Engineer at TapTapCreate
-- Experience: 2+ years software engineering experience (including internship at Zversal)
+- Background: Zversal (Internship)
 - Education: B.Tech, Guru Nanak Dev University (GNDU)
 - Focus Areas: Frontend Engineering, Web & Mobile UI, Cross-Platform Apps, Product Delivery, Quality & UX
 - Email: panesarmahika07@gmail.com
@@ -35,7 +35,7 @@ Google Play Developer Page: https://play.google.com/store/apps/dev?id=6039030544
 
 ### 3. Paras Bagri
 - Role: Co-Founder & Full-Stack Engineer at TapTapCreate
-- Experience: 2+ years software engineering experience (including Recordbay and Physics Wallah)
+- Background: Recordbay and Physics Wallah
 - Location: Bengaluru, India
 - Technical Stack: React, React Native, TypeScript, JavaScript, Tailwind CSS, Svelte, Go, Git
 - Public GitHub Repositories: 96
