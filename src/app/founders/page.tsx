@@ -21,8 +21,9 @@ import EmailActionButton from '@/components/EmailActionButton';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata: Metadata = {
-  title: 'Founders — Pursharth Zutshi, Mahika Panesar & Paras Bagri',
-  description: `Meet the 3 co-founders and software engineers behind ${STUDIO.name}: Pursharth Zutshi (Full-Stack AI Engineer), Mahika Panesar (Frontend Engineer), and Paras Bagri (Full-Stack Engineer) — 6 live shipped apps across iOS, Android, and macOS.`,
+  title: 'Founders & Engineering Team',
+  description:
+    'Meet Pursharth Zutshi, Mahika Panesar, and Paras Bagri, the three software engineers behind TapTapCreate. Explore 6 live apps across iOS, Android, and macOS, plus their LinkedIn, GitHub, and portfolios.',
   keywords: [
     'Pursharth Zutshi',
     'Mahika Panesar',
@@ -44,15 +45,15 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'profile',
     url: `${SITE_URL}/founders`,
-    title: 'TapTapCreate Founders — Pursharth Zutshi, Mahika Panesar & Paras Bagri',
+    title: 'Founders & Engineering Team | TapTapCreate',
     description:
-      'Three practicing software engineers building and shipping 6 live apps across iOS, Android, and macOS.',
+      'Meet Pursharth Zutshi, Mahika Panesar, and Paras Bagri. Three software engineers building and shipping 6 live apps across iOS, Android, and macOS.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'TapTapCreate Founders — 3 Engineers, 6 Shipped Apps',
+    title: 'Founders & Engineering Team | TapTapCreate',
     description:
-      'Meet Pursharth Zutshi, Mahika Panesar & Paras Bagri — LinkedIn, GitHub, portfolios, and verified shipped work.',
+      'Meet Pursharth Zutshi, Mahika Panesar, and Paras Bagri. Explore 6 live apps, GitHub, LinkedIn, and portfolios.',
   },
 };
 

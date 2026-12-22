@@ -11,7 +11,7 @@ Google Play Developer Page: https://play.google.com/store/apps/dev?id=6039030544
 
 - [Home](https://taptapcreate-website.vercel.app/): Overview of TapTapCreate apps, privacy-first philosophy, and FAQs.
 - [All Apps](https://taptapcreate-website.vercel.app/apps): Filterable directory of all 6 shipped apps across iOS, Android, and macOS.
-- [Founders & Engineering Team](https://taptapcreate-website.vercel.app/founders): Profiles of co-founders Pursharth Zutshi, Mahika Panesar, and Paras Bagri (6+ years combined engineering experience, LinkedIn, GitHub, portfolios, and direct emails).
+- [Founders & Engineering Team](https://taptapcreate-website.vercel.app/founders): Profiles of co-founders Pursharth Zutshi, Mahika Panesar, and Paras Bagri with live apps, LinkedIn, GitHub, portfolios, and direct emails.
 - [About](https://taptapcreate-website.vercel.app/about): Studio story and native-first cross-platform engineering principles.
 - [Support & FAQ](https://taptapcreate-website.vercel.app/support): Searchable FAQ and direct support request form.
 - [Privacy Policy](https://taptapcreate-website.vercel.app/privacy)
@@ -28,9 +28,9 @@ Google Play Developer Page: https://play.google.com/store/apps/dev?id=6039030544
 
 ## Co-Founders
 
-- **Pursharth Zutshi** — Co-Founder & Full-Stack AI Engineer (2+ years experience, Amritsar, Punjab, Guru Nanak Dev University). Skills: React.js, Next.js, TypeScript, Node.js, MongoDB, RAG Pipelines, React Native, macOS Apps. Email: 13phzi@gmail.com | Portfolio: https://portfolio-website-beta-self-85.vercel.app/ | LinkedIn: https://www.linkedin.com/in/pursharth-zutshi-06b755281/ | GitHub: https://github.com/Pursharthzutshi
-- **Mahika Panesar** — Co-Founder & Frontend Engineer (2+ years experience, B.Tech Guru Nanak Dev University, internship at Zversal). Skills: Frontend Engineering, Web & Mobile UI, Cross-Platform Apps, Product Delivery, Quality & UX. Email: panesarmahika07@gmail.com | LinkedIn: https://www.linkedin.com/in/mahika-panesar-b9a4751b6/ | GitHub: https://github.com/panesarmahika07
-- **Paras Bagri** — Co-Founder & Full-Stack Engineer (2+ years experience, Bengaluru, Recordbay & Physics Wallah). Skills: React, React Native, TypeScript, JavaScript, Tailwind CSS, Svelte, Go, Git. Email: parasbagri1729@gmail.com | Portfolio: https://golden-cucurucho-730d04.netlify.app/ | LinkedIn: https://www.linkedin.com/in/paras-bagri-2a0780270/ | GitHub: https://github.com/parasbagri
+- **Pursharth Zutshi** — Co-Founder & Full-Stack AI Engineer (Amritsar, Punjab, Guru Nanak Dev University). Skills: React.js, Next.js, TypeScript, Node.js, MongoDB, RAG Pipelines, React Native, macOS Apps. Email: 13phzi@gmail.com | Portfolio: https://portfolio-website-beta-self-85.vercel.app/ | LinkedIn: https://www.linkedin.com/in/pursharth-zutshi-06b755281/ | GitHub: https://github.com/Pursharthzutshi
+- **Mahika Panesar** — Co-Founder & Frontend Engineer (B.Tech Guru Nanak Dev University, background at Zversal). Skills: Frontend Engineering, Web & Mobile UI, Cross-Platform Apps, Product Delivery, Quality & UX. Email: panesarmahika07@gmail.com | LinkedIn: https://www.linkedin.com/in/mahika-panesar-b9a4751b6/ | GitHub: https://github.com/panesarmahika07
+- **Paras Bagri** — Co-Founder & Full-Stack Engineer (Bengaluru, Recordbay & Physics Wallah). Skills: React, React Native, TypeScript, JavaScript, Tailwind CSS, Svelte, Go, Git. Email: parasbagri1729@gmail.com | Portfolio: https://golden-cucurucho-730d04.netlify.app/ | LinkedIn: https://www.linkedin.com/in/paras-bagri-2a0780270/ | GitHub: https://github.com/parasbagri
 
 ## Extended Context
 
