@@ -18,8 +18,18 @@ export default function AboutPage() {
         Building calm, capable apps for everyday life.
       </h1>
       <p className="mt-5 text-base leading-relaxed text-slate-600 dark:text-slate-300 sm:text-lg">
-        {STUDIO.name} is an independent product studio founded by {STUDIO.founder}. We design and engineer focused applications for iPhone, iPad, Android, and macOS—combining playful creativity, practical AI workflows, and local-first productivity tools.
+        {STUDIO.name} is an independent product studio co-founded by three software engineers—Pursharth Zutshi, Mahika Panesar, and Paras Bagri. We design and engineer focused applications for iPhone, iPad, Android, and macOS—combining playful creativity, practical AI workflows, and local-first productivity tools.
       </p>
+
+      <div className="mt-6">
+        <Link
+          href="/founders"
+          className="inline-flex items-center gap-2 rounded-2xl bg-violet-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-violet-700"
+        >
+          Meet the 3 Co-Founders
+          <ArrowRight className="h-4 w-4" />
+        </Link>
+      </div>
 
       {/* Studio Story & Stack */}
       <div className="mt-12 grid gap-6 sm:grid-cols-2">

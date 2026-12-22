@@ -10,6 +10,8 @@ const CATEGORY_FILTERS: Array<'All' | AppCategory> = [
   'Creativity',
   'AI & Writing',
   'Productivity',
+  'Utilities',
+  'Finance',
 ];
 
 export default function AppsDirectoryClient() {
@@ -76,7 +78,7 @@ export default function AppsDirectoryClient() {
             No apps match that combination.
           </p>
           <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-            Reset filters to view all 4 TapTapCreate apps.
+            Reset filters to view all {APPS.length} TapTapCreate apps.
           </p>
           <button
             type="button"

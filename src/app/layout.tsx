@@ -25,9 +25,11 @@ export const metadata: Metadata = {
   keywords: [
     'TapTapCreate',
     'Sketchly',
-    'AI Notes',
-    'AI Notes for Mac',
+    'Avenlith',
+    'Avenlith for Mac',
     'Todo List Desktop',
+    'Age Calculator DOB Zodiac',
+    'Money Manager Track Expenses',
     'iOS apps',
     'macOS apps',
     'Android apps',

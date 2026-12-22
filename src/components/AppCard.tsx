@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { ArrowRight, CheckCircle2, Monitor, Smartphone } from 'lucide-react';
 import type { TapTapApp } from '@/data/apps';
+import StoreButtons from './StoreButtons';
 
 function PlatformBadge({ platform }: { platform: string }) {
   const isMac = platform === 'macOS';
@@ -82,21 +83,25 @@ export default function AppCard({ app }: { app: TapTapApp }) {
         </ul>
       </div>
 
-      {/* Footer CTA */}
-      <div className="mt-6 flex items-center justify-between border-t border-slate-100 pt-4 dark:border-slate-800">
-        <span className="text-xs font-medium text-slate-400 dark:text-slate-500">
-          {app.category}
-        </span>
-        <Link
-          href={`/apps/${app.slug}`}
-          className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition-all hover:opacity-95"
-          style={{
-            background: `linear-gradient(135deg, ${app.accentColor}, ${app.accentSecondary})`,
-          }}
-        >
-          View App Details
-          <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
-        </Link>
+      {/* Download Buttons + Footer CTA */}
+      <div className="mt-6 space-y-4 border-t border-slate-100 pt-4 dark:border-slate-800">
+        <StoreButtons links={app.storeLinks} variant="card" />
+
+        <div className="flex items-center justify-between pt-1">
+          <span className="text-xs font-medium text-slate-400 dark:text-slate-500">
+            {app.category}
+          </span>
+          <Link
+            href={`/apps/${app.slug}`}
+            className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition-all hover:opacity-95"
+            style={{
+              background: `linear-gradient(135deg, ${app.accentColor}, ${app.accentSecondary})`,
+            }}
+          >
+            View App Details
+            <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+          </Link>
+        </div>
       </div>
     </div>
   );

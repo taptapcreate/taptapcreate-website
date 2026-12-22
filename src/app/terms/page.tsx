@@ -26,7 +26,7 @@ export default function TermsPage() {
             1. Acceptance of Terms
           </h2>
           <p className="mt-3">
-            By downloading or using any {STUDIO.name} application—including Sketchly, AI Notes: Write &amp; Reply, AI Notes for Mac, and Todo List—you agree to these Terms of Use and our{' '}
+            By downloading or using any {STUDIO.name} application—including Sketchly, Avenlith, Avenlith for Mac, Todo List, Age Calculator – DOB &amp; Zodiac, and Money Manager – Track Expenses—you agree to these Terms of Use and our{' '}
             <Link href="/privacy" className="font-semibold text-violet-600 underline dark:text-violet-400">
               Privacy Policy
             </Link>
@@ -46,7 +46,7 @@ export default function TermsPage() {
               <strong>Credit Packs:</strong> Purchased one-time credit packs remain available until used. When both a subscription allowance and wallet credits exist, subscription allowances are applied first according to each app’s documented billing policy.
             </p>
             <p>
-              <strong>Restoring Purchases:</strong> Use the in-app Restore Purchases option with the store account that completed the purchase. For AI Notes, you may also use your private recovery code to access purchased credit balances across supported platforms.
+              <strong>Restoring Purchases:</strong> Use the in-app Restore Purchases option with the store account that completed the purchase. For Avenlith, you may also use your private recovery code to access purchased credit balances across supported platforms.
             </p>
           </div>
         </section>
@@ -56,7 +56,7 @@ export default function TermsPage() {
             3. AI-Generated Output &amp; User Responsibility
           </h2>
           <p className="mt-3">
-            AI features in AI Notes and Sketchly generate summaries, replies, diagrams, stories, and coloring outlines using automated models. AI output can contain inaccuracies—please review important details, dates, code, or external communications before relying on or sharing them. You are responsible for ensuring you have the rights to any photos, documents, or third-party workspace data you submit.
+            AI features in Avenlith and Sketchly generate summaries, replies, diagrams, stories, and coloring outlines using automated models. AI output can contain inaccuracies—please review important details, dates, code, or external communications before relying on or sharing them. You are responsible for ensuring you have the rights to any photos, documents, or third-party workspace data you submit.
           </p>
         </section>
 
