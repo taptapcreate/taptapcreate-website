@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { Mail, Sparkles, ArrowUpRight } from 'lucide-react';
+import { Mail, ArrowUpRight } from 'lucide-react';
 import { APPS, STUDIO } from '@/data/apps';
 
 export default function Footer() {
@@ -11,9 +11,11 @@ export default function Footer() {
           {/* Studio summary */}
           <div className="md:col-span-4">
             <Link href="/" className="inline-flex items-center gap-2.5">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-violet-600 via-indigo-600 to-sky-500 text-white shadow-sm">
-                <Sparkles className="h-4.5 w-4.5" />
-              </span>
+              <img
+                src="/images/taptapcreate-mark.jpg"
+                alt={`${STUDIO.name} logo`}
+                className="h-9 w-9 rounded-xl border border-slate-200/80 object-cover shadow-sm dark:border-slate-700/80"
+              />
               <span className="text-lg font-bold tracking-tight text-slate-900 dark:text-white">
                 {STUDIO.name}
               </span>

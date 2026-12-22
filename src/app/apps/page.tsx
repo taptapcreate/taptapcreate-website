@@ -1,15 +1,39 @@
 import type { Metadata } from 'next';
 import AppsDirectoryClient from '@/components/AppsDirectoryClient';
-import { STUDIO } from '@/data/apps';
+import JsonLd from '@/components/JsonLd';
+import { APPS, SITE_URL, STUDIO } from '@/data/apps';
 
 export const metadata: Metadata = {
-  title: 'All Apps',
-  description: `Browse all mobile and macOS apps built by ${STUDIO.name}: Sketchly, Avenlith, Avenlith for Mac, Todo List, Age Calculator, and Money Manager.`,
+  title: 'All Apps — iOS, Android & macOS',
+  description: `Browse all ${APPS.length} mobile and macOS apps built by ${STUDIO.name}: Sketchly, Avenlith, Avenlith for Mac, Todo List, Age Calculator, and Money Manager.`,
+  alternates: { canonical: '/apps' },
+  openGraph: {
+    url: `${SITE_URL}/apps`,
+    title: `All Apps | ${STUDIO.name}`,
+    description: `Browse all ${APPS.length} live apps built by ${STUDIO.name} on iOS, Android, and macOS.`,
+  },
 };
 
 export default function AppsPage() {
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: `All Apps by ${STUDIO.name}`,
+    url: `${SITE_URL}/apps`,
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: APPS.map((app, idx) => ({
+        '@type': 'ListItem',
+        position: idx + 1,
+        name: app.name,
+        url: `${SITE_URL}/apps/${app.slug}`,
+      })),
+    },
+  };
+
   return (
     <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+      <JsonLd data={schema} />
       <div className="max-w-3xl">
         <span className="text-xs font-bold uppercase tracking-widest text-violet-600 dark:text-violet-400">
           {STUDIO.name} Catalog

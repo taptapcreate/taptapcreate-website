@@ -3,7 +3,6 @@ export interface FounderProfile {
   name: string;
   initials: string;
   role: string;
-  experience: string;
   location?: string;
   education?: string;
   companies: string[];
@@ -25,16 +24,15 @@ export const FOUNDERS: FounderProfile[] = [
     name: 'Pursharth Zutshi',
     initials: 'PZ',
     role: 'Co-Founder & Full-Stack AI Engineer',
-    experience: '2+ Years Experience',
     location: 'Amritsar, Punjab',
     education: 'Guru Nanak Dev University (GNDU)',
     companies: ['Metis Technologies / Recordbay'],
     accentFrom: '#7C3AED',
     accentTo: '#0EA5E9',
     summary:
-      'Full-stack AI developer and indie app creator with 2+ years of industry experience building React/Next.js apps, Node.js backends, RAG pipelines, React Native mobile apps, and macOS desktop products for TapTapCreate.',
+      'Full-stack AI developer and indie app creator building React/Next.js apps, Node.js backends, RAG pipelines, React Native mobile apps, and macOS desktop products for TapTapCreate.',
     highlights: [
-      '2+ years of software engineering experience building production React/Next.js web interfaces, Node.js services, and automation scripts',
+      'Builds production React/Next.js web interfaces, Node.js services, and JS automation scripts',
       'End-to-end creator & publisher of TapTapCreate apps across iOS, Android, and macOS—including AI workflows and RAG pipelines',
       'Strong builder portfolio across React, Next.js, TypeScript, Storybook, Node.js, MongoDB, and 80 public GitHub repositories',
     ],
@@ -59,16 +57,15 @@ export const FOUNDERS: FounderProfile[] = [
     name: 'Mahika Panesar',
     initials: 'MP',
     role: 'Co-Founder & Frontend Engineer',
-    experience: '2+ Years Experience',
     education: 'B.Tech · Guru Nanak Dev University (GNDU)',
     companies: ['Zversal (Internship)'],
     accentFrom: '#EC4899',
     accentTo: '#8B5CF6',
     summary:
-      'B.Tech graduate and frontend engineer with 2+ years of industry experience contributing to modern web products and co-building TapTapCreate’s cross-platform suite of mobile and desktop applications.',
+      'B.Tech graduate and frontend engineer contributing to modern web products and co-building TapTapCreate’s cross-platform suite of mobile and desktop applications.',
     highlights: [
-      '2+ years of engineering experience delivering frontend features in real-world software teams',
-      'B.Tech graduate from Guru Nanak Dev University (GNDU) with industry internship experience at Zversal',
+      'Delivers clean frontend features and user-first interfaces in collaborative software teams',
+      'B.Tech graduate from Guru Nanak Dev University (GNDU) with industry background at Zversal',
       'Drives consistent UI quality, dependable execution, and collaborative delivery across TapTapCreate’s 6 live apps',
     ],
     skills: [
@@ -88,15 +85,14 @@ export const FOUNDERS: FounderProfile[] = [
     name: 'Paras Bagri',
     initials: 'PB',
     role: 'Co-Founder & Full-Stack Engineer',
-    experience: '2+ Years Experience',
     location: 'Bengaluru',
     companies: ['Recordbay', 'Physics Wallah'],
     accentFrom: '#059669',
     accentTo: '#0EA5E9',
     summary:
-      'Full-stack software engineer with 2+ years of industry experience across frontend, mobile, and backend stacks—passionate about modern technologies, collaborative shipping, and building scalable products end-to-end.',
+      'Full-stack software engineer working across frontend, mobile, and backend stacks—passionate about modern technologies, collaborative shipping, and building scalable products end-to-end.',
     highlights: [
-      '2+ years of engineering experience across companies including Recordbay (remote) and Physics Wallah (listed on GitHub)',
+      'Works across companies including Recordbay (remote) and Physics Wallah (listed on GitHub)',
       'Ships responsive web and mobile products with React, React Native, TypeScript, Tailwind CSS, Svelte, and Go',
       'Prolific builder and collaborator with 96 public GitHub repositories focused on practical real-world apps',
     ],

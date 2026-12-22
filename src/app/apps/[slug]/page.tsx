@@ -12,9 +12,10 @@ import {
   ShieldCheck,
   Sparkles,
 } from 'lucide-react';
-import { APPS, getAppBySlug, STUDIO } from '@/data/apps';
+import { APPS, getAppBySlug, SITE_URL, STUDIO } from '@/data/apps';
 import AppPreviewShowcase from '@/components/AppPreviewShowcase';
 import StoreButtons from '@/components/StoreButtons';
+import JsonLd from '@/components/JsonLd';
 
 export function generateStaticParams() {
   return APPS.map((app) => ({ slug: app.slug }));
@@ -33,6 +34,25 @@ export async function generateMetadata({
   return {
     title: `${app.name} — ${app.subtitle}`,
     description: app.tagline,
+    alternates: { canonical: `/apps/${app.slug}` },
+    openGraph: {
+      type: 'website',
+      url: `${SITE_URL}/apps/${app.slug}`,
+      title: `${app.name} — ${app.subtitle}`,
+      description: app.tagline,
+      images: [
+        {
+          url: `${SITE_URL}${app.previewImage || app.icon}`,
+          alt: app.name,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${app.name} — ${app.subtitle}`,
+      description: app.tagline,
+      images: [`${SITE_URL}${app.previewImage || app.icon}`],
+    },
   };
 }
 
@@ -49,8 +69,51 @@ export default async function AppDetailPage({
 
   const otherApps = APPS.filter((item) => item.slug !== app.slug);
 
+  const appSchema = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'SoftwareApplication',
+      name: app.name,
+      applicationCategory: app.category,
+      operatingSystem: app.platforms.join(', '),
+      description: app.description,
+      url: `${SITE_URL}/apps/${app.slug}`,
+      image: `${SITE_URL}${app.icon}`,
+      offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'USD',
+      },
+      author: {
+        '@type': 'Organization',
+        name: STUDIO.name,
+        url: SITE_URL,
+      },
+      installUrl: app.storeLinks.map((s) => s.href),
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: app.faqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.question,
+        acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+      })),
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+        { '@type': 'ListItem', position: 2, name: 'Apps', item: `${SITE_URL}/apps` },
+        { '@type': 'ListItem', position: 3, name: app.name, item: `${SITE_URL}/apps/${app.slug}` },
+      ],
+    },
+  ];
+
   return (
     <div className="pb-20">
+      <JsonLd data={appSchema} />
       {/* HERO HEADER */}
       <section className="relative overflow-hidden border-b border-slate-200/80 bg-white/60 pt-10 pb-16 dark:border-slate-800/80 dark:bg-[#0b101d]">
         <div

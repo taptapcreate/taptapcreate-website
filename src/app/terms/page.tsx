@@ -5,6 +5,7 @@ import { STUDIO } from '@/data/apps';
 export const metadata: Metadata = {
   title: 'Terms of Use',
   description: `Terms of Use for ${STUDIO.name} mobile and desktop applications.`,
+  alternates: { canonical: '/terms' },
 };
 
 export default function TermsPage() {

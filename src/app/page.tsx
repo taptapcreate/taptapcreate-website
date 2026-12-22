@@ -1,4 +1,5 @@
 import React from 'react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import {
   ArrowRight,
@@ -11,12 +12,62 @@ import {
   Smartphone,
   Sparkles,
 } from 'lucide-react';
-import { APPS, STUDIO, STUDIO_FAQS } from '@/data/apps';
+import { APPS, SITE_URL, STUDIO, STUDIO_FAQS } from '@/data/apps';
+import { FOUNDERS } from '@/data/founders';
 import AppCard from '@/components/AppCard';
+import JsonLd from '@/components/JsonLd';
+
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+  openGraph: {
+    url: SITE_URL,
+    title: `${STUDIO.name} — Mobile & Mac AI, Creative & Productivity Apps`,
+    description: STUDIO.description,
+  },
+};
 
 export default function HomePage() {
+  const structuredData = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Organization',
+      name: STUDIO.name,
+      url: SITE_URL,
+      email: STUDIO.email,
+      description: STUDIO.description,
+      founders: FOUNDERS.map((f) => ({
+        '@type': 'Person',
+        name: f.name,
+        jobTitle: f.role,
+        sameAs: [f.linkedinUrl, f.githubUrl, ...(f.portfolioUrl ? [f.portfolioUrl] : [])],
+      })),
+      sameAs: [STUDIO.appleDeveloperUrl, STUDIO.googlePlayDeveloperUrl],
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: STUDIO.name,
+      url: SITE_URL,
+      description: STUDIO.description,
+      publisher: { '@type': 'Organization', name: STUDIO.name },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: STUDIO_FAQS.map((faq) => ({
+        '@type': 'Question',
+        name: faq.question,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: faq.answer,
+        },
+      })),
+    },
+  ];
+
   return (
     <div className="relative overflow-hidden">
+      <JsonLd data={structuredData} />
       {/* HERO SECTION */}
       <section className="studio-grid-bg relative border-b border-slate-200/80 dark:border-slate-800/80">
         {/* Background glows */}

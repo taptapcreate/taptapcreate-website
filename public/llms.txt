@@ -1,0 +1,37 @@
+# TapTapCreate
+
+> Independent software studio co-founded by three software engineers — Pursharth Zutshi, Mahika Panesar, and Paras Bagri — building fast, privacy-conscious mobile and macOS apps across iOS, Android, and desktop.
+
+Website: https://taptapcreate-website.vercel.app
+Contact: taptapcreate43@gmail.com
+Apple App Store Developer Portfolio: https://apps.apple.com/developer/pursharth-zutshi/id1856952308
+Google Play Developer Page: https://play.google.com/store/apps/dev?id=6039030544696005344
+
+## Key Pages
+
+- [Home](https://taptapcreate-website.vercel.app/): Overview of TapTapCreate apps, privacy-first philosophy, and FAQs.
+- [All Apps](https://taptapcreate-website.vercel.app/apps): Filterable directory of all 6 shipped apps across iOS, Android, and macOS.
+- [Founders & Engineering Team](https://taptapcreate-website.vercel.app/founders): Profiles of co-founders Pursharth Zutshi, Mahika Panesar, and Paras Bagri (6+ years combined engineering experience, LinkedIn, GitHub, portfolios, and direct emails).
+- [About](https://taptapcreate-website.vercel.app/about): Studio story and native-first cross-platform engineering principles.
+- [Support & FAQ](https://taptapcreate-website.vercel.app/support): Searchable FAQ and direct support request form.
+- [Privacy Policy](https://taptapcreate-website.vercel.app/privacy)
+- [Terms of Use](https://taptapcreate-website.vercel.app/terms)
+
+## Live Shipped Apps
+
+- [Sketchly](https://taptapcreate-website.vercel.app/apps/sketchly): Family camera-to-sketch coloring studio with Tabletop AR, interactive puzzles, story books, and watermark-free PDF books. Google Play: https://play.google.com/store/apps/details?id=com.taptapcreate.aicolorsketch
+- [Avenlith](https://taptapcreate-website.vercel.app/apps/ai-notes): AI Smart Notes & Smart Reply for iOS and Android (13 note formats, 20 languages, PDF/Office/video/audio inputs, Mermaid diagrams). App Store: https://apps.apple.com/us/app/avenlith/id6757496314 | Google Play: https://play.google.com/store/apps/details?id=com.taptapcreate.ainotes
+- [Avenlith for Mac](https://taptapcreate-website.vercel.app/apps/ai-notes-mac): Native ad-free macOS AI workspace featuring Book Studio, screen/window capture, macOS Services, Notification Center widgets, and workplace/database connectors. App Store: https://apps.apple.com/us/app/avenlith/id6757496314
+- [Todo List](https://taptapcreate-website.vercel.app/apps/todo-list): Offline-first SQLite task studio for macOS, iOS, and Android with interactive WidgetKit widgets, on-device Apple Vision OCR, checkpoints, calendar blocking, and VS Code bridge. App Store: https://apps.apple.com/app/todo-list-organize-achieve/id6755927675 | Google Play: https://play.google.com/store/apps/details?id=com.taptapcreate.TodoApp
+- [Age Calculator – DOB & Zodiac](https://taptapcreate-website.vercel.app/apps/age-calculator): Precision age calculator (years to seconds), birthday & milestone countdowns, baby/pet/relationship calculators, Western & Chinese zodiac, planetary ages, and greetings library. App Store: https://apps.apple.com/app/age-calculator-dob-zodiac/id6756681508 | Google Play: https://play.google.com/store/apps/details?id=com.taptapcreate.agecalculator
+- [Money Manager – Track Expenses](https://taptapcreate-website.vercel.app/apps/money-manager): Income, expense, monthly category budget, and spending trend tracker with Personal & Business profiles, Privacy Balance toggle, quick date pills, and region-scaled quick amount chips. App Store: https://apps.apple.com/app/money-manager-track-expenses/id6755887312 | Google Play: https://play.google.com/store/apps/details?id=com.taptapcreate.moneymanager
+
+## Co-Founders
+
+- **Pursharth Zutshi** — Co-Founder & Full-Stack AI Engineer (2+ years experience, Amritsar, Punjab, Guru Nanak Dev University). Skills: React.js, Next.js, TypeScript, Node.js, MongoDB, RAG Pipelines, React Native, macOS Apps. Email: 13phzi@gmail.com | Portfolio: https://portfolio-website-beta-self-85.vercel.app/ | LinkedIn: https://www.linkedin.com/in/pursharth-zutshi-06b755281/ | GitHub: https://github.com/Pursharthzutshi
+- **Mahika Panesar** — Co-Founder & Frontend Engineer (2+ years experience, B.Tech Guru Nanak Dev University, internship at Zversal). Skills: Frontend Engineering, Web & Mobile UI, Cross-Platform Apps, Product Delivery, Quality & UX. Email: panesarmahika07@gmail.com | LinkedIn: https://www.linkedin.com/in/mahika-panesar-b9a4751b6/ | GitHub: https://github.com/panesarmahika07
+- **Paras Bagri** — Co-Founder & Full-Stack Engineer (2+ years experience, Bengaluru, Recordbay & Physics Wallah). Skills: React, React Native, TypeScript, JavaScript, Tailwind CSS, Svelte, Go, Git. Email: parasbagri1729@gmail.com | Portfolio: https://golden-cucurucho-730d04.netlify.app/ | LinkedIn: https://www.linkedin.com/in/paras-bagri-2a0780270/ | GitHub: https://github.com/parasbagri
+
+## Extended Context
+
+- [Full LLM Reference](https://taptapcreate-website.vercel.app/llms-full.txt)
