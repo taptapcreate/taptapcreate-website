@@ -36,14 +36,9 @@ export default function Navbar() {
           <img
             src="/images/taptapcreate-mark.jpg"
             alt={`${STUDIO.name} logo`}
-            className="h-9 w-9 rounded-xl border border-slate-200/80 object-cover shadow-sm transition-transform duration-200 group-hover:scale-105 dark:border-slate-700/80"
+            className="h-9 w-9 shrink-0 rounded-xl border border-slate-200/80 object-cover shadow-sm transition-transform duration-200 group-hover:scale-105 dark:border-slate-700/80"
           />
-          <div className="flex flex-col leading-none">
-            <span className="text-base font-bold tracking-tight">{STUDIO.name}</span>
-            <span className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
-              Mobile &amp; Mac Studio
-            </span>
-          </div>
+          <span className="text-base font-bold tracking-tight">{STUDIO.name}</span>
         </Link>
 
         {/* Desktop Nav */}

@@ -24,6 +24,7 @@ export interface StoreLink {
   platform: Platform | 'All Platforms';
   href: string;
   note?: string;
+  disabled?: boolean;
 }
 
 export interface TapTapApp {
@@ -43,6 +44,7 @@ export interface TapTapApp {
   accentSecondary: string;
   gradientClass: string;
   badgeText: string;
+  comingSoon?: boolean;
   heroStats: { label: string; value: string }[];
   storeLinks: StoreLink[];
   featureGroups: AppFeatureGroup[];
@@ -97,6 +99,7 @@ export const APPS: TapTapApp[] = [
     accentSecondary: '#F59E0B',
     gradientClass: 'from-orange-500 via-amber-500 to-rose-500',
     badgeText: 'Family & Creativity',
+    comingSoon: true,
     heroStats: [
       { label: 'Platforms', value: 'iOS & Android' },
       { label: 'Export', value: 'Watermark-Free' },
@@ -108,12 +111,14 @@ export const APPS: TapTapApp[] = [
         label: 'Google Play',
         platform: 'Android',
         href: STUDIO.sketchlyPlayStoreUrl,
+        disabled: true,
       },
       {
         label: 'App Store',
         platform: 'iOS',
         href: STUDIO.appleDeveloperUrl,
-        note: 'Available under TapTapCreate developer portfolio',
+        note: 'Coming soon to the App Store',
+        disabled: true,
       },
     ],
     featureGroups: [

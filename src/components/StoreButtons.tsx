@@ -77,6 +77,19 @@ export default function StoreButtons({
       <div className="flex flex-wrap gap-2">
         {links.map((store) => {
           const meta = getPlatformMeta(store.platform);
+          if (store.disabled) {
+            return (
+              <span
+                key={`${store.platform}-${store.label}`}
+                aria-disabled="true"
+                title="Coming Soon"
+                className="inline-flex cursor-not-allowed items-center gap-1.5 rounded-xl border border-slate-200/80 bg-slate-100/80 px-3 py-1.5 text-xs font-semibold text-slate-400 dark:border-slate-800 dark:bg-slate-800/60 dark:text-slate-500"
+              >
+                <span className="opacity-60">{meta.icon}</span>
+                <span>{meta.shortLabel} · Soon</span>
+              </span>
+            );
+          }
           return (
             <a
               key={`${store.platform}-${store.label}`}
@@ -101,6 +114,28 @@ export default function StoreButtons({
       {links.map((store) => {
         const meta = getPlatformMeta(store.platform);
         const isPrimary = store.platform !== 'macOS';
+        if (store.disabled) {
+          return (
+            <button
+              key={`${store.platform}-${store.label}`}
+              type="button"
+              disabled
+              aria-disabled="true"
+              title={store.note || 'Coming Soon'}
+              className="inline-flex cursor-not-allowed items-center gap-3 rounded-2xl border border-slate-200/90 bg-slate-100 px-4 py-2.5 text-left text-slate-500 opacity-80 dark:border-slate-800 dark:bg-slate-800/80 dark:text-slate-400"
+            >
+              <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-slate-200/80 opacity-70 dark:bg-slate-700/70">
+                {meta.icon}
+              </span>
+              <span className="flex flex-col leading-tight">
+                <span className="text-[10px] font-medium uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                  Coming Soon · {store.platform}
+                </span>
+                <span className="text-sm font-bold">{store.label}</span>
+              </span>
+            </button>
+          );
+        }
         return (
           <a
             key={`${store.platform}-${store.label}`}

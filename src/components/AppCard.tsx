@@ -35,15 +35,22 @@ export default function AppCard({ app }: { app: TapTapApp }) {
               className="h-16 w-16 shrink-0 rounded-2xl border border-slate-200/80 object-cover shadow-md dark:border-slate-700"
             />
             <div>
-              <span
-                className="inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-semibold"
-                style={{
-                  backgroundColor: `${app.accentColor}18`,
-                  color: app.accentColor,
-                }}
-              >
-                {app.badgeText}
-              </span>
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span
+                  className="inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-semibold"
+                  style={{
+                    backgroundColor: `${app.accentColor}18`,
+                    color: app.accentColor,
+                  }}
+                >
+                  {app.badgeText}
+                </span>
+                {app.comingSoon && (
+                  <span className="inline-flex items-center rounded-full border border-amber-300/80 bg-amber-50 px-2.5 py-0.5 text-[11px] font-semibold text-amber-800 dark:border-amber-700/60 dark:bg-amber-950/60 dark:text-amber-300">
+                    Coming Soon
+                  </span>
+                )}
+              </div>
               <h3 className="mt-1.5 text-xl font-bold tracking-tight text-slate-900 dark:text-white">
                 {app.name}
               </h3>

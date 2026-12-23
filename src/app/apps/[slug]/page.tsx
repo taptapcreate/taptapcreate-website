@@ -89,7 +89,7 @@ export default async function AppDetailPage({
         name: STUDIO.name,
         url: SITE_URL,
       },
-      installUrl: app.storeLinks.map((s) => s.href),
+      installUrl: app.storeLinks.filter((s) => !s.disabled).map((s) => s.href),
     },
     {
       '@context': 'https://schema.org',
@@ -138,15 +138,22 @@ export default async function AppDetailPage({
                   className="h-20 w-20 rounded-3xl border border-slate-200/80 object-cover shadow-lg dark:border-slate-700"
                 />
                 <div>
-                  <span
-                    className="inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold"
-                    style={{
-                      backgroundColor: `${app.accentColor}1c`,
-                      color: app.accentColor,
-                    }}
-                  >
-                    {app.badgeText}
-                  </span>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span
+                      className="inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold"
+                      style={{
+                        backgroundColor: `${app.accentColor}1c`,
+                        color: app.accentColor,
+                      }}
+                    >
+                      {app.badgeText}
+                    </span>
+                    {app.comingSoon && (
+                      <span className="inline-flex items-center rounded-full border border-amber-300/80 bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-800 dark:border-amber-700/60 dark:bg-amber-950/60 dark:text-amber-300">
+                        Coming Soon
+                      </span>
+                    )}
+                  </div>
                   <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">
                     {app.name}
                   </h1>
