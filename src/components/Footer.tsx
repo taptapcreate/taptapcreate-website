@@ -12,9 +12,9 @@ export default function Footer() {
           <div className="md:col-span-4">
             <Link href="/" className="inline-flex items-center gap-2.5">
               <img
-                src="/images/taptapcreate-mark.jpg"
+                src="/images/taptapcreate-mark.svg"
                 alt={`${STUDIO.name} logo`}
-                className="h-9 w-9 rounded-xl border border-slate-200/80 object-cover shadow-sm dark:border-slate-700/80"
+                className="h-9 w-9 shrink-0 rounded-xl shadow-sm ring-1 ring-slate-900/10 dark:ring-white/10"
               />
               <span className="text-lg font-bold tracking-tight text-slate-900 dark:text-white">
                 {STUDIO.name}

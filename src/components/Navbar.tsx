@@ -34,9 +34,9 @@ export default function Navbar() {
           onClick={() => setMobileOpen(false)}
         >
           <img
-            src="/images/taptapcreate-mark.jpg"
+            src="/images/taptapcreate-mark.svg"
             alt={`${STUDIO.name} logo`}
-            className="h-9 w-9 shrink-0 rounded-xl border border-slate-200/80 object-cover shadow-sm transition-transform duration-200 group-hover:scale-105 dark:border-slate-700/80"
+            className="h-9 w-9 shrink-0 rounded-xl shadow-sm ring-1 ring-slate-900/10 transition-transform duration-200 group-hover:scale-105 dark:ring-white/10"
           />
           <span className="text-base font-bold tracking-tight">{STUDIO.name}</span>
         </Link>
